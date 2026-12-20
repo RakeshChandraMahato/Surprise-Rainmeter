@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linecap="round" stroke-linejoin="round">
+<title>Surprise • vector edition</title>
+<defs>
+<linearGradient id="hair" x2="0" y2="1"><stop stop-color="#28201f"/><stop offset="1" stop-color="#302524"/></linearGradient>
+<linearGradient id="skin" x2="0" y2="1"><stop stop-color="#dec0c0"/><stop offset="1" stop-color="#efd6cb"/></linearGradient>
+<linearGradient id="eye" x2="0" y2="1"><stop stop-color="#656879"/><stop offset=".7" stop-color="#737784"/><stop offset="1" stop-color="#898993"/></linearGradient>
+<path id="tuft" d="M43 143Q54 145 56 151Q65 189 96 197L99 210Q74 201 64 213Q62 188 38 198Q57 175 28 172Q50 164 43 143Z"/>
+<path id="locks" d="M48 105Q36 108 27 97Q41 95 50 79Q56 70 67 67Q51 57 39 70Q46 51 64 55Q56 31 88 21Q73 33 74 58C88 4 141 37 177 21Q187 18 194 19Q198 30 194 42Q204 42 213 37L208 57Q226 71 226 102Q229 111 238 113Q235 119 220 118Q225 128 221 134Q216 137 207 117Q194 137 179 138Q170 139 176 130Q182 123 183 115Q170 113 162 88Q157 103 146 109L137 102Q130 115 119 102L110 77Q96 82 89 105Q85 114 81 104L76 130Q67 130 65 118Q66 141 56 132Q44 122 48 105Z"/>
+<path id="coat" d="M112 161L172 161Q204 193 206 225L165 222L126 224L99 223Z"/>
+<path id="head" d="M58 87Q43 111 55 143Q63 155 84 156Q99 176 133 176Q166 177 184 156Q224 155 212 119L192 65L103 58Z"/>
+</defs>
+<g fill="#fffefd" stroke="#fffefd" stroke-width="10">
+<use href="#coat"/><use href="#head"/><use href="#locks"/><use href="#tuft"/>
+</g>
+<use href="#tuft" fill="#c7912d"/>
+<use href="#coat" fill="#2c2423"/>
+<path fill="#e8e0d2" d="M116 164L173 161Q163 197 162 223L127 224Q125 196 116 164"/>
+<path fill="#c8aaa1" d="M118 167L173 160L159 193L139 180L131 194Z"/>
+<path fill="#404456" d="M133 189L139 181L148 189L145 199L149 223L132 224L135 200Z"/>
+<path fill="#f3ebe0" d="M120 166L139 179L131 188ZM140 179L165 166L154 186Z"/>
+<use href="#head" fill="url(#skin)"/>
+<path fill="#cc8980" d="M52 118L77 122Q76 144 84 156Q47 153 52 118"/>
+<path fill="#bf8178" d="M186 142Q191 136 202 132Q209 138 197 143Q187 148 186 142"/>
+<path fill="#b7867d" d="M119 138Q123 137 124 141Q120 143 119 138"/>
+<path id="mouth" fill="#713f36" d="M124 156C128 141 150 147 149 161C149 175 120 176 124 156"/>
+<path d="M125 105L125 126M134 106L132 126M143 107L140 125" fill="none" stroke="#be999a" stroke-width="4.3"/>
+<g id="eyes">
+<g id="left" transform="translate(103 123)">
+<g class="iris"><ellipse rx="15.5" ry="18" fill="url(#eye)" transform="rotate(-9)"/>
+<ellipse class="pupil" rx="3.5" ry="4.6" fill="#404455"/></g>
+<path class="lid" d="M-14 -2 Q0 6 14 -1" stroke="#463233" stroke-width="3.2" fill="none" opacity="0"/>
+</g>
+<g id="right" transform="translate(162 126)">
+<g class="iris"><ellipse rx="16" ry="18" fill="url(#eye)" transform="rotate(-9)"/>
+<ellipse class="pupil" rx="3.5" ry="4.6" fill="#404455"/></g>
+<path class="lid" d="M-14 -2 Q0 6 14 -1" stroke="#463233" stroke-width="3.2" fill="none" opacity="0"/>
+</g>
+</g>
+<use href="#locks" fill="url(#hair)"/>
+<path fill="#463531" d="M83 99Q98 80 117 96Q122 108 110 100Q95 92 83 102ZM146 104Q167 87 184 107Q192 119 179 111Q163 99 147 109Z"/>
+<path fill="none" stroke="#574640" stroke-width="4.5" d="M94 80L116 73M157 77L174 84"/>
+<g fill="none" stroke="#693c2e" stroke-width="4.4">
+<path d="M73 74Q59 85 54 106L68 96Q65 104 68 113"/>
+<path d="M206 57Q199 63 182 66L198 78L182 81Q197 83 206 106"/>
+</g></svg>
