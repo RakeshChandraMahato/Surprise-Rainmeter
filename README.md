@@ -2,7 +2,7 @@
 
 A desktop companion that follows your cursor, blinks, and hops when clicked.
 
-![Surprise character](Skins/Surprise/@Resources/Surprise-HD.png)
+![Surprise follows the pointer, blinks, hops with sparkles on click, and moves when dragged](Surprise.gif)
 
 **[Download Surprise 3.1 for Windows](https://github.com/RakeshChandraMahato/Surprise-Rainmeter/releases/download/v3.1/Surprise-3.1.rmskin)**
 
